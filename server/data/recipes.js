@@ -1033,3 +1033,39 @@ module.exports = recipes;
 // Pita https://www.facebook.com/share/r/1Cb8HP8zW6
 // Quesarito https://www.facebook.com/share/v/19zP325kTT
 // Carbonara https://www.facebook.com/share/v/16V6xguxwgq
+// French toast originally without bread:  https://www.facebook.com/share/r/1GdCN3vXEv
+// Lemon anginetti: https://www.facebook.com/share/v/1ARqBRdk4K
+// Croissant bread: https://www.facebook.com/share/v/1QSKD4HAzg
+// Cheesecake Cream puff: https://www.facebook.com/share/v/18pxTH2LCQ
+// Buffalo chicken burger: https://www.facebook.com/share/r/1Jm7Cb2stX
+// Graham cracker cake: https://www.facebook.com/share/r/1FrBRBttBs
+// Egg Jeanette: https://www.facebook.com/share/r/19wt7f7eGo/?mibextid=wwXI
+// Center of cinnamon rolls: https://www.facebook.com/share/r/1F3o35jvdu
+// Lumpia: https://www.facebook.com/share/r/1CYYAnGbbT
+// Rotisserie chicken sandwich: https://www.facebook.com/share/r/1AKtLb3cLK
+// Chicken cordon bleu: https://www.facebook.com/share/r/1FW1h8e8iv
+// Cheesy breadsticks: https://www.facebook.com/share/r/1MhsrYMUrh
+// Lattaolo https://www.facebook.com/share/r/1GNW1WP9MS
+// Crab Rangoon rocket: https://www.facebook.com/share/r/1C81WsS1kL
+// Pie crust: https://www.facebook.com/share/r/1FC9jVdPyz
+// Apple pie: https://www.facebook.com/share/v/1FXQKZGaMY
+// Smash burger: https://www.facebook.com/share/v/1ST89zZtQh
+// Chicken nuggets: https://www.facebook.com/share/r/1A3wMn4BU6
+// Soup dumpling: https://www.facebook.com/share/v/1CPNj2QBNE
+// Hunters potato’s: https://www.dontgobaconmyheart.co.uk/hunters-smashed-potatoes
+// Hashbrown chicken cutlets: https://www.facebook.com/share/r/1JSHaQk9CV
+// Egg Katsu: https://www.facebook.com/share/r/19mBjyD95F
+// Turkey pot pie baked potatoes: https://www.facebook.com/share/r/1EDhk6nsoQ
+// Smash burgers: https://www.facebook.com/share/r/1A23zMhVyU
+// Honey butter toast: https://www.facebook.com/share/r/1WcYSHonGJ
+// Meatball pasta: https://www.facebook.com/share/r/1ABkVeMSYM
+// Potato pommed https://www.facebook.com/share/r/1DfKqdhtJS
+// Italian Stromboli : https://www.facebook.com/share/r/1EM51e8aXQ
+// Beef bulgogi hot pockets: https://www.facebook.com/share/r/1FVHhKhwmi
+// Chicken parm https://www.facebook.com/share/r/1CZeX31T8P
+// Homemade Kit Kat: https://www.facebook.com/share/r/19UMrkZYfJ
+// Chicken cheese dip: https://www.facebook.com/share/r/1FPEkubFVS
+// Garlic Parmesan hash brown: https://www.facebook.com/share/r/14tjb864PN2
+// Fish and chips https://www.facebook.com/share/r/1F7AKPHju7
+// Mozzarella sticks https://www.facebook.com/share/r/1KZuhUuXxu
+// Garlic confit pasta: https://drveganblog.com/garlic-confit-pasta/?fbclid=IwdGRleAVqIS1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUSflWyMLoUjyC7tQ9htHiUK5hdVdYnNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9BXfVqoyq6sJRHvZyjUE4hK4DuasAWvz4Whm2oKg2EKtwcV3DhyIhbA1nY5w_aem_onSQ_7VtmIOnGO610SNO6g
