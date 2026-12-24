@@ -997,7 +997,6 @@ module.exports = recipes;
 // Jalapeño poppers smash burger - https://www.facebook.com/share/r/18hzKhaGf7
 // Chicken parm egg roll - https://www.facebook.com/share/r/19knZL6QMf
 // Crispy chicken salad taco - https://www.facebook.com/share/r/1FCW8Px5rj
-// Taco Bell - https://www.facebook.com/share/v/1GY6hqHR4E
 // Garlic butter soy chicken sandwiches - https://www.facebook.com/share/r/172Y3fXpgD
 // Pizza log - https://www.facebook.com/share/r/1DWSrKgcWM
 // Chick fil a nuggets - https://www.facebook.com/share/v/19FiwKSsJC
@@ -1035,7 +1034,7 @@ module.exports = recipes;
 // Pita https://www.facebook.com/share/r/1Cb8HP8zW6
 // Quesarito https://www.facebook.com/share/v/19zP325kTT
 // Carbonara https://www.facebook.com/share/v/16V6xguxwgq
-// French toast originally without bread:  https://www.facebook.com/share/r/1GdCN3vXEv
+// French toast originally without bread: https://www.facebook.com/share/r/1GdCN3vXEv
 // Lemon anginetti: https://www.facebook.com/share/v/1ARqBRdk4K
 // Croissant bread: https://www.facebook.com/share/v/1QSKD4HAzg
 // Cheesecake Cream puff: https://www.facebook.com/share/v/18pxTH2LCQ
