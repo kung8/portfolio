@@ -362,6 +362,8 @@ const INGREDIENTS = {
             name: 'fire roasted diced tomatoes', category: INGREDIENT_CATEGORY.CANNED, img: "https://plus.unsplash.com/premium_photo-1670845441397-9b45c5869a32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzQwOTU5NDAxfA&ixlib=rb-4.0.3&q=80&w=400"
         },
         FRIED_SHALLOTS: { name: 'fried shallots', category: INGREDIENT_CATEGORY.CANNED },
+        FRITO_JALAPENO_CHEESE_DIP: { name: 'Frito jalapeno cheese dip', category: INGREDIENT_CATEGORY.CANNED },
+        FRITO_MILD_CHEESE_DIP: { name: 'Frito mild cheese dip', category: INGREDIENT_CATEGORY.CANNED },
         GUMBO_SOUP: { name: 'gumbo soup', category: INGREDIENT_CATEGORY.CANNED },
         INSTANT_RAMEN: {
             name: 'instant ramen', category: INGREDIENT_CATEGORY.CANNED, img: "https://images.unsplash.com/photo-1470324161839-ce2bb6fa6bc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzQwOTY4NzY2fA&ixlib=rb-4.0.3&q=80&w=400"
@@ -1102,6 +1104,7 @@ const INGREDIENTS = {
         },
         SWEET_RICE: { name: 'sweet rice', category: INGREDIENT_CATEGORY.GRAIN },
         TORTILLA: { name: 'tortilla', category: INGREDIENT_CATEGORY.GRAIN, img: "https://images.unsplash.com/photo-1591266123515-46149ea0b0a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzQwOTcwOTkxfA&ixlib=rb-4.0.3&q=80&w=400" },
+        TOSTADA: { name: 'tostada', category: INGREDIENT_CATEGORY.GRAIN },
         VERMICELLI_RICE_NOODLES: { name: 'vermicelli rice noodles', category: INGREDIENT_CATEGORY.GRAIN },
         UDON_NOODLES: { name: 'udon noodles', category: INGREDIENT_CATEGORY.GRAIN },
         WHEAT_TORTILLA: {

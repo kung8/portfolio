@@ -148,6 +148,7 @@ const crescentRolls = require("./recipes/crescent-rolls");
 const crispyChickenRicePaperBites = require('./recipes/crispy-chicken-rice-paper-bites.js');
 const crockpotRoast = require('./recipes/crockpot-roast.js');
 const croissants = require("./recipes/croissants");
+const crunchwrapSupreme = require('./recipes/crunchwrap-supreme.js');
 const curryPuff = require('./recipes/curry-puff.js');
 const deconstructedAppleCrisp = require('./recipes/deconstructed-apple-crisp.js');
 const dijonChicken = require("./recipes/dijon-chicken");
@@ -548,6 +549,7 @@ const recipes = [
     mexicanChickenBake,
     mexicanMeatballSoup,
     guacamole,
+    crunchwrapSupreme,
 
     // PUERTO RICAN
     groundBeefPastelitos,
