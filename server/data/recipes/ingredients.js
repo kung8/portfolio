@@ -394,6 +394,7 @@ const INGREDIENTS = {
         SPLIT_PEA_SOUP: { name: 'split pea soup', category: INGREDIENT_CATEGORY.CANNED },
         STUFFING_MIX: { name: 'stuffing mix', category: INGREDIENT_CATEGORY.CANNED },
         SUN_DRIED_TOMATOES: { name: 'sun dried tomatoes', category: INGREDIENT_CATEGORY.CANNED },
+        TOMATO_BOUILLON: { name: 'tomato bouillon', category: INGREDIENT_CATEGORY.CANNED },
         TOMATO_PASTE: { name: 'tomato paste', category: INGREDIENT_CATEGORY.CANNED },
         TOMATO_PUREE: { name: 'tomato puree', category: INGREDIENT_CATEGORY.CANNED },
         TOMATO_SAUCE: { name: 'tomato sauce', category: INGREDIENT_CATEGORY.CANNED },
@@ -827,6 +828,7 @@ const INGREDIENTS = {
         WHIPPED_TOPPING: {
             name: 'whipped topping', category: INGREDIENT_CATEGORY.DAIRY
         },
+        WHITE_QUESO: { name: 'white queso', category: INGREDIENT_CATEGORY.DAIRY },
         WHOLE_MILK: {
             name: 'whole milk', category: INGREDIENT_CATEGORY.DAIRY, img: "https://images.unsplash.com/photo-1550583724-b2692b85b150?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzQwOTY3NjUwfA&ixlib=rb-4.0.3&q=80&w=400"
         },

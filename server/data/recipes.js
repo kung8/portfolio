@@ -359,6 +359,7 @@ const spicyGingeryChicken = require('./recipes/spicy-gingery-chicken.js');
 const spicyItalianFlatbread = require('./recipes/spicy-italian-flatbread.js'); // TODO: finish adding recipe
 const springRolls = require('./recipes/spring-rolls.js');
 const steak = require('./recipes/steak.js');
+const steakAndCheeseRice = require('./recipes/steak-and-cheese-rice.js');
 const stickyToffeePudding = require("./recipes/sticky-toffee-pudding");
 const strawberryGelato = require("./recipes/strawberry-gelato");
 const stuffedPepperCasserole = require('./recipes/stuffed-pepper-casserole.js');
@@ -723,6 +724,7 @@ const recipes = [
     pastaSalad,
     macaroniSalad,
     bakedBreadedChicken,
+    steakAndCheeseRice,
     phillyCheesesteak,
     phillyCheesesteakSliders,
     meatballSub,

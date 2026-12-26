@@ -97,6 +97,7 @@ const GENRES = {
     SOUTHERN: 'Southern',
     SPANISH: 'Spanish',
     SWEDISH: 'Swedish',
+    SWISS: 'Swiss',
     TAIWANESE: 'Taiwanese',
     THAI: 'Thai',
     TURKISH: 'Turkish',
