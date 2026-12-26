@@ -23,7 +23,7 @@ module.exports = {
     img: '',
     available: true,
     recommended: false,
-    createdAt: '{{createdAt}}',
+    createdAt: '2026-12-26 09:53:25',
     modifiedAt: '2026-12-26 09:53:25',
     category: [CATEGORIES.LUNCH, CATEGORIES.DINNER],
     genre: [GENRES.FRENCH],
