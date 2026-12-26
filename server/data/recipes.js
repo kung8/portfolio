@@ -273,6 +273,7 @@ const naan = require("./recipes/naan");
 const noBakeCannoliDelight = require("./recipes/no-bake-cannoli-delight");
 const noBakeCookie = require("./recipes/no-bake-cookie");
 const noBakePumpkinPie = require('./recipes/no-bake-pumpkin-pie.js');
+const nutterButters = require('./recipes/nutter-butters.js');
 const oatmealRaisinCookies = require("./recipes/oatmeal-raisin-cookies");
 const onionRings = require('./recipes/onion-rings.js');
 const orangeChicken = require("./recipes/orange-chicken");
@@ -824,6 +825,7 @@ const recipes = [
     peanutButterCup,
     snickerdoodle,
     chocolateChipCookies,
+    nutterButters,
     peanutButterCookies,
     peanutButterThumbprintCookies,
     oatmealRaisinCookies,
