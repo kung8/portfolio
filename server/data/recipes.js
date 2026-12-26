@@ -1046,7 +1046,6 @@ module.exports = recipes;
 // Center of cinnamon rolls: https://www.facebook.com/share/r/1F3o35jvdu
 // Lumpia: https://www.facebook.com/share/r/1CYYAnGbbT
 // Rotisserie chicken sandwich: https://www.facebook.com/share/r/1AKtLb3cLK
-// Chicken cordon bleu: https://www.facebook.com/share/r/1FW1h8e8iv
 // Cheesy breadsticks: https://www.facebook.com/share/r/1MhsrYMUrh
 // Lattaolo https://www.facebook.com/share/r/1GNW1WP9MS
 // Crab Rangoon rocket: https://www.facebook.com/share/r/1C81WsS1kL
