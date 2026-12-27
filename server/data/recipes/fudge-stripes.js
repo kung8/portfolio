@@ -13,7 +13,7 @@ const {
     TYPES,
     YIELD_UNITS
 } = require('./constants');
-const { ALL_PURPOSE_FLOUR, BAKING_SHEET, COOKIE_CUTTERS, KOSHER_SALT, MIXING_BOWL, OVEN, PARCHMENT_PAPER, PLASTIC_WRAP, POWDERED_SUGAR, REFRIGERATOR, ROLLING_PIN, SEMI_SWEET_CHOCOLATE_CHIPS, UNSALTED_BUTTER, VANILLA_EXTRACT } = require('./ingredients');
+const { ALL_PURPOSE_FLOUR, BAKING_SHEET, COOKIE_CUTTERS, COOLING_RACK, KOSHER_SALT, MIXING_BOWL, OVEN, PARCHMENT_PAPER, PLASTIC_WRAP, POWDERED_SUGAR, REFRIGERATOR, ROLLING_PIN, SEMI_SWEET_CHOCOLATE_CHIPS, UNSALTED_BUTTER, VANILLA_EXTRACT } = require('./ingredients');
 
 const BUTTER_SUGAR = 'Butter Sugar';
 const VANILLA_SECTION = 'Vanilla';
@@ -28,7 +28,7 @@ module.exports = {
     available: true,
     recommended: false,
     createdAt: '2026-12-26 23:03:57',
-    modifiedAt: '2026-12-26 23:03:57',
+    modifiedAt: '2026-12-26 23:47:24',
     category: [CATEGORIES.DESSERT],
     genre: [GENRES.AMERICAN],
     method: [METHODS.BAKE],
@@ -60,10 +60,12 @@ module.exports = {
     supplies: [
         MIXING_BOWL,
         PLASTIC_WRAP,
-        BAKING_SHEET,
+        { ...BAKING_SHEET, amount: 2 },
         PARCHMENT_PAPER,
         ROLLING_PIN,
-        COOKIE_CUTTERS,
+        { ...COOKIE_CUTTERS, additionalDetails: '2 or 2.5 inch' },
+        { ...COOKIE_CUTTERS, additionalDetails: '3/4 inch' },
+        COOLING_RACK,
     ],
     directions: [
         { step: `In a mixing bowl, cream the "${BUTTER_SUGAR}" section ingredients.`, section: SECTIONS.PREP_BATTER },

@@ -263,6 +263,7 @@ const mexicanChickenBake = require("./recipes/mexican-chicken-bake"); // TODO: f
 const mexicanCilantroLimeChicken = require("./recipes/mexican-cilantro-lime-chicken");
 const mexicanEnchiladas = require("./recipes/mexican-enchiladas");
 const mexicanMeatballSoup = require("./recipes/mexican-meatball-soup");
+const milanoCookies = require('./recipes/milano-cookies.js');
 const miniDetroitPizza = require('./recipes/mini-detroit-pizza.js');
 const mississippiMudPotatoes = require('./recipes/mississippi-mud-potatoes.js');
 const mochi = require("./recipes/mochi");
@@ -828,6 +829,7 @@ const recipes = [
     peanutButterCup,
     snickerdoodle,
     chocolateChipCookies,
+    milanoCookies,
     fudgeStripes,
     nutterButters,
     peanutButterCookies,
@@ -1074,5 +1076,6 @@ module.exports = recipes;
 // Garlic Parmesan hash brown: https://www.facebook.com/share/r/14tjb864PN2
 // Fish and chips https://www.facebook.com/share/r/1F7AKPHju7
 // Mozzarella sticks https://www.facebook.com/share/r/1KZuhUuXxu
-// Garlic confit pasta: https://drveganblog.com/garlic-confit-pasta/?fbclid=IwdGRleAVqIS1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUSflWyMLoUjyC7tQ9htHiUK5hdVdYnNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9BXfVqoyq6sJRHvZyjUE4hK4DuasAWvz4Whm2oKg2EKtwcV3DhyIhbA1nY5w_aem_onSQ_7VtmIOnGO610SNO6g
-// Beef bulgogi ramen: https://www.facebook.com/reel/2576973419464341/?mibextid=rS40aB7S9Ucbxw6v
+// Garlic confit pasta: https://drveganblog.com/garlic-confit-pasta/
+// Beef bulgogi ramen: https://www.facebook.com/reel/2576973419464341/
+// Smashed Burgers: https://www.dontgobaconmyheart.co.uk/hunters-smashed-potatoes
