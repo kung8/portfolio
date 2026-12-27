@@ -175,6 +175,7 @@ const friedChickenWithHotHoney = require('./recipes/fried-chicken-with-hot-honey
 const frozenMudPie = require("./recipes/frozen-mud-pie");
 const fruitCompote = require('./recipes/fruit-compote.js');
 const fruitTart = require('./recipes/fruit-tart.js');
+const fudgeStripes = require('./recipes/fudge-stripes.js');
 const funnelCake = require('./recipes/funnel-cake.js');
 const gaiLanWithOysterSauce = require('./recipes/gai-lan-with-oyster-sauce.js');
 const garlicBreadsticks = require("./recipes/garlic-breadsticks");
@@ -827,6 +828,7 @@ const recipes = [
     peanutButterCup,
     snickerdoodle,
     chocolateChipCookies,
+    fudgeStripes,
     nutterButters,
     peanutButterCookies,
     peanutButterThumbprintCookies,
@@ -1073,3 +1075,4 @@ module.exports = recipes;
 // Fish and chips https://www.facebook.com/share/r/1F7AKPHju7
 // Mozzarella sticks https://www.facebook.com/share/r/1KZuhUuXxu
 // Garlic confit pasta: https://drveganblog.com/garlic-confit-pasta/?fbclid=IwdGRleAVqIS1leHRuA2FlbQIxMQBwZG9mBWZkaWQWUSflWyMLoUjyC7tQ9htHiUK5hdVdYnNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9BXfVqoyq6sJRHvZyjUE4hK4DuasAWvz4Whm2oKg2EKtwcV3DhyIhbA1nY5w_aem_onSQ_7VtmIOnGO610SNO6g
+// Beef bulgogi ramen: https://www.facebook.com/reel/2576973419464341/?mibextid=rS40aB7S9Ucbxw6v

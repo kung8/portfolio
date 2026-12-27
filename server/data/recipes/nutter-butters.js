@@ -25,7 +25,7 @@ module.exports = {
     available: true,
     recommended: false,
     createdAt: '2026-12-26 09:06:45',
-    modifiedAt: '2026-12-26 09:06:45',
+    modifiedAt: '2026-12-26 23:03:57',
     category: [CATEGORIES.SNACK, CATEGORIES.DESSERT],
     genre: [GENRES.AMERICAN],
     method: [METHODS.BAKE, METHODS.CHILLED],
@@ -36,7 +36,12 @@ module.exports = {
     cookTime: { amount: 15, unit: TIME_UNITS.MINUTE },
     waitTime: { amount: 1.25, unit: TIME_UNITS.HOUR },
     websites: [
-        { label: 'Nutter Butters', link: 'https://www.crowdedkitchen.com/homemade-nutter-butters/?fbclid=IwdGRleAVWFyRleHRuA2FlbQIxMQBwZG9mBWZkaWQWURhrh9zpQLQwk-WQUW4iW_7nIx9Pv3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9ps8d-tb7Y24oWewLjY_X8gVdKFfL8Im3luJecRLVFuYWg1FS0HcGKcpnOyA_aem_8Wlz1SFd8T5plVGgdSMQWQ', authors: ['Lexi Harrison'], finder: 'Kevin Ung' }
+        {
+            label: 'Nutter Butters',
+            link: 'https://www.crowdedkitchen.com/homemade-nutter-butters',
+            authors: ['Lexi Harrison'],
+            finder: 'Kevin Ung',
+        }
     ],
     ingredients: [
         { ...UNSALTED_BUTTER, amount: 1, unit: INGREDIENT_UNITS.CUP, additionalDetails: 'melted', section: SECTIONS.BUTTER },
