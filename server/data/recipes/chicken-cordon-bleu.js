@@ -1,4 +1,8 @@
-// const example1 = '../assets/Products/example-1.jpeg';
+const bleu1 = '../assets/Products/chicken-cordon-bleu-1.jpeg';
+const bleu2 = '../assets/Products/chicken-cordon-bleu-2.jpeg';
+const bleu3 = '../assets/Products/chicken-cordon-bleu-3.jpeg';
+const bleu4 = '../assets/Products/chicken-cordon-bleu-4.jpeg';
+const bleu5 = '../assets/Products/chicken-cordon-bleu-5.jpeg';
 
 const {
     CATEGORIES,
@@ -14,17 +18,16 @@ const {
     TYPES,
     YIELD_UNITS
 } = require('./constants');
-const { ALL_PURPOSE_FLOUR, BLACK_PEPPER, BREADCRUMBS, CHICKEN_BREAST, COOKED_HAM, EGG, GRUYERE_CHEESE, JASMINE_RICE, MILK, NUTMEG, SALT, UNSALTED_BUTTER, VEGETABLE_OIL } = require('./ingredients');
+const { ALL_PURPOSE_FLOUR, BLACK_PEPPER, BREADCRUMBS, CHICKEN_BREAST, COOKED_HAM, CUTTING_BOARD, DEEP_FRYER, EGG, FREEZER, GRUYERE_CHEESE, JASMINE_RICE, KNIFE, LARGE_BOWL, MILK, NUTMEG, OVEN, PLASTIC_WRAP, SALT, SAUCEPAN, STOVE, THERMOMETER, UNSALTED_BUTTER, VEGETABLE_OIL, WHISK } = require('./ingredients');
 
 module.exports = {
-    wip: true,
     cardName: 'Chicken Cordon Bleu',
     name: 'Chicken Cordon Bleu',
-    img: '',
+    img: bleu5,
     available: true,
-    recommended: false,
+    recommended: true,
     createdAt: '2026-12-26 09:53:25',
-    modifiedAt: '2026-12-26 15:22:03',
+    modifiedAt: '2026-12-27 21:11:41',
     category: [CATEGORIES.LUNCH, CATEGORIES.DINNER],
     genre: [GENRES.FRENCH, GENRES.SWISS],
     method: [METHODS.BAKE, METHODS.DEEP_FRY],
@@ -63,22 +66,35 @@ module.exports = {
 
         { ...JASMINE_RICE, amount: '', unit: '', additionalDetails: 'cooked', section: SECTIONS.SERVING },
     ],
-    appliances: [],
-    supplies: [],
+    appliances: [
+        FREEZER,
+        DEEP_FRYER,
+        OVEN,
+        STOVE,
+    ],
+    supplies: [
+        PLASTIC_WRAP,
+        CUTTING_BOARD,
+        KNIFE,
+        { ...LARGE_BOWL, amount: 3 },
+        SAUCEPAN,
+        WHISK,
+        THERMOMETER,
+    ],
     directions: [
         { step: `Butterfly the chicken.`, section: SECTIONS.PREP_CHICKEN },
         { step: `Pound the chicken until it is an even thickness.`, section: SECTIONS.PREP_CHICKEN },
         { step: `Season both sides with salt and pepper.`, section: SECTIONS.PREP_CHICKEN },
-        { step: `Place slices of ham and cheese.`, section: SECTIONS.PREP_CHICKEN },
-        { step: `Roll the chicken tightly to seal all the filling goodness.`, section: SECTIONS.PREP_CHICKEN },
-        { step: `Wrap the chicken roll with plastic wrap to secure it. Twist the ends of the plastic wrap tightly.`, section: SECTIONS.PREP_CHICKEN },
+        { step: `Place slices of ham and cheese.`, section: SECTIONS.PREP_CHICKEN, img: bleu1 },
+        { step: `Roll the chicken tightly to seal all the filling goodness.`, section: SECTIONS.PREP_CHICKEN, img: bleu2 },
+        { step: `Wrap the chicken roll with plastic wrap to secure it. Twist the ends of the plastic wrap tightly.`, section: SECTIONS.PREP_CHICKEN, img: bleu3 },
         { step: `Place in the freezer for 30 minutes.`, section: SECTIONS.PREP_CHICKEN },
 
         { step: `Heat up oil in a deep fryer or a pot to 350ºF.`, section: SECTIONS.PREHEAT_OIL },
         { step: `Preheat the oven to 350ºF.`, section: SECTIONS.PREHEAT_OVEN },
         { step: `Dredge the chicken: (1) flour, (2) egg, (3) breadcrumbs.`, section: SECTIONS.DREDGE },
         { step: `Deep fry until golden brown.`, section: SECTIONS.DEEP_FRY },
-        { step: `Bake until internal temperature reaches 165ºF (about 20 minutes).`, section: SECTIONS.BAKE },
+        { step: `Bake until internal temperature reaches 165ºF (about 20 minutes).`, section: SECTIONS.BAKE, img: bleu4 },
 
         { step: `Over medium heat, add butter and flour to a saucepan.`, section: SECTIONS.COOK_SAUCE },
         { step: `Stir it constantly until it forms a smooth roux.`, section: SECTIONS.COOK_SAUCE },
