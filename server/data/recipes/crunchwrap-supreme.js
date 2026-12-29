@@ -1,4 +1,7 @@
-// const example1 = '../assets/Products/example-1.jpeg';
+const wrap1 = '../assets/Products/crunchwrap-supreme-1.jpeg';
+const wrap2 = '../assets/Products/crunchwrap-supreme-2.jpeg';
+const wrap3 = '../assets/Products/crunchwrap-supreme-3.jpeg';
+const wrap4 = '../assets/Products/crunchwrap-supreme-4.jpeg';
 
 const {
     CATEGORIES,
@@ -15,20 +18,19 @@ const {
     TYPES,
     YIELD_UNITS
 } = require('./constants');
-const { FRITO_JALAPENO_CHEESE_DIP, FRITO_MILD_CHEESE_DIP, FRYING_PAN, GROUND_BEEF, ICEBERG_LETTUCE, ROMA_TOMATO, SAUCEPAN, SOUR_CREAM, STOVE, TACO_SEASONING, TORTILLA, TOSTADA } = require('./ingredients');
+const { COLANDER, FRITO_JALAPENO_CHEESE_DIP, FRITO_MILD_CHEESE_DIP, FRYING_PAN, GROUND_BEEF, ICEBERG_LETTUCE, ROMA_TOMATO, SAUCEPAN, SOUR_CREAM, STOVE, TACO_SEASONING, TORTILLA, TOSTADA } = require('./ingredients');
 
 const WARM_CHEESE = 'Warm Cheese';
 const TOAST_WRAP = 'Toast Wrap';
 
 module.exports = {
-    wip: true,
     cardName: 'Crunchwrap Supreme',
     name: 'Crunchwrap Supreme',
-    img: '',
+    img: wrap4,
     available: true,
-    recommended: false,
+    recommended: true,
     createdAt: '2026-12-23 23:40:02',
-    modifiedAt: '2026-12-23 23:40:02',
+    modifiedAt: '2026-12-28 20:33:53',
     category: [CATEGORIES.LUNCH, CATEGORIES.DINNER],
     genre: [GENRES.AMERICAN, GENRES.MEXICAN],
     method: [METHODS.PAN_FRY],
@@ -57,22 +59,24 @@ module.exports = {
     ],
     supplies: [
         { ...FRYING_PAN, amount: 2 },
-        SAUCEPAN
+        SAUCEPAN,
+        COLANDER,
     ],
     directions: [
         { step: `In a pan, spread the ground beef and cover with water.`, section: SECTIONS.COOK_BEEF },
         { step: `Add your preferred taco seasoning and stir until well combined.`, section: SECTIONS.COOK_BEEF },
         { step: `Over medium-high heat, cook the beef until browned and the water has reduced a bit. It won't be completely dry.`, section: SECTIONS.COOK_BEEF },
+        { step: `Drain.`, section: SECTIONS.COOK_BEEF },
 
         { step: `In a saucepan, combine the "${SECTIONS.CHEESE}" section ingredients. Warm the sauces.`, section: WARM_CHEESE },
 
         { step: `In a clean dry pan, warm the tortillas over medium heat until pliable.`, section: SECTIONS.ASSEMBLY },
         { step: `On a clean surface, lay out the warmed tortilla.`, section: SECTIONS.ASSEMBLY },
-        { step: `In the center of the tortilla layer: beef, cheese, tostada, sour cream, lettuce, and tomato.`, section: SECTIONS.ASSEMBLY },
-        { step: `Fold the edges over the center and hold the layers in place as you overlap each edge.`, section: SECTIONS.ASSEMBLY },
+        { step: `In the center of the tortilla layer: beef, cheese, tostada, sour cream, lettuce, and tomato.`, section: SECTIONS.ASSEMBLY, img: wrap1 },
+        { step: `Fold the edges over the center and hold the layers in place as you overlap each edge.`, section: SECTIONS.ASSEMBLY, img: wrap2 },
 
         { step: `In a hot pan, place a wrap with the folded side down and sear for 10 to 15 seconds.`, section: TOAST_WRAP },
-        { step: `Flip and sear the other side.`, section: TOAST_WRAP },
+        { step: `Flip and sear the other side.`, section: TOAST_WRAP, img: wrap3 },
 
         { step: `Enjoy the homemade Crunchwrap Supreme immediately served with your favorite toppings!`, section: SECTIONS.SERVE },
     ],
