@@ -1,6 +1,8 @@
 const { cloneDeep } = require('lodash');
 const cookbook = require('./cookbook');
 
+const PRESENT = 'Present';
+
 const formatCookbookExperience = () => {
     const newCookbook = cloneDeep(cookbook);
     delete newCookbook.images
@@ -125,7 +127,7 @@ const experiences = [
         organization: 'Weave',
         description: 'Software company',
         location: 'Lehi, UT',
-        dateRange: ['Jul 2021', 'Present'],
+        dateRange: ['Jul 2021', PRESENT],
         bullets: [
             'Engaged with cross-functional team members with different disciplines to build, migrate, deprecate, and maintain various Automated and Manual Messaging features to provide a more robust and reliable experience for customers',
             'Refactored components to use new or updated RESTful API contracts and standardize dependencies to more modern tech',
@@ -141,11 +143,13 @@ const experiences = [
             'Figma',
             'Postman',
             'Cypress',
+            'Playwright',
             'Linear',
             'Dayjs',
             'React Virtuoso',
             'Craft JS',
-            'Use Debounced'
+            'Use Debounced',
+            'Claude',
         ],
         url: 'https://www.getweave.com/',
         hosted: true,
@@ -156,7 +160,7 @@ const experiences = [
         organization: 'Budding Acorn',
         description: 'Board game company',
         location: 'American Fork, UT',
-        dateRange: ['Oct 2022', 'Present'],
+        dateRange: ['Oct 2022', PRESENT],
         bullets: [
             'Coordinated all aspects of the product journey including product ideation, prototyping, product testing, and final product delivery',
             'Negotiated with vendors to manufacture the products and hired freelance designers to create the final artwork and renderings',
